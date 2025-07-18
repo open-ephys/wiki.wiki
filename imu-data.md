@@ -3,12 +3,14 @@
 The BNO055 is an inertial measurement unit (IMU), a device that takes various measurements regarding
 its own orientation such as accelerometer, magnetometer, and gyroscope measurements. The BNO055 is
 capable of fusing these data to produce absolute orientation (both quaternions and Euler angles),
-acceleration, and gravity data. Open Ephys acquisition systems provide an interface for acquiring
-this fused data from a BNO055 on an animal's headstage or miniscope.
+acceleration, and gravity data. Open Ephys acquisition systems such as ONIX and the acquisition
+board Gen3 provide an interface for acquiring this fused data from a BNO055 on an animal's headstage
+or miniscope.
 
 > [!IMPORTANT] 
-> In addition to a compatible acquisition system, the headstage itself must also be
-> also support this capability, i.e. the headstage itself must have a BNO055.  
+> - In addition to a compatible acquisition system, the headstage itself must also be also support
+>   this capability, i.e. the headstage itself must have a BNO055. 
+> - The Miniscope DAQ v3 only allows acquisition of quaternion data. The other fused data is unavailable. 
 
 ## Absolute Orientation Data
 
