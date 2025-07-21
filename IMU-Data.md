@@ -24,7 +24,7 @@ and a "zero-rotation". The BNO055's rotational reference frame axes are defined 
 
 ![enu coordinates](./imu-data_source-material/bno055_enu.svg)
 
-This configuration is known as East, North, Up (ENU) coordinates.
+This configuration is known as [East, North, Up (ENU) coordinates](https://en.wikipedia.org/wiki/Local_tangent_plane_coordinates#Local_east,_north,_up_(ENU)_coordinates).
 
 The BNO055 also has local axes that rotate as the BNO055 rotates. The BNO055's "zero-rotation" is
 defined as when its own local axes are aligned with the reference frame axes. 
