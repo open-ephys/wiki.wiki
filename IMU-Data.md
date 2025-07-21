@@ -22,7 +22,7 @@ and a "zero-rotation". The BNO055's rotational reference frame axes are defined 
 - +Y points North
 - +Z points opposite the direction of Earth's gravitational pull 
 
-![enu coordinates](./imu-data-source-material/bno055_enu.svg)
+![enu coordinates](./imu-data_source-material/bno055_enu.svg)
 
 This configuration is known as East, North, Up (ENU) coordinates.
 
@@ -35,8 +35,8 @@ The BNO055's local axes are remapped to maintain a level of consistency across h
 example, the low profile 64ch SPI headstage and the Neuropixels 2.0e headstage have their local
 BNO055 axes mapped as such:
 
-<img src="./imu-data-source-material/OEPS-6571_axes.jpg" alt="low profile 64ch spi headstage (OEPS-6571) axes" width="40%"/>
-<img src="./imu-data-source-material/OEPS-7745_axes.jpg" alt="neuropixels 2.0e headstage (OEPS-7745) axes" width="40%"/>
+<img src="./imu-data_source-material/OEPS-6571_axes.jpg" alt="low profile 64ch spi headstage (OEPS-6571) axes" width="40%"/>
+<img src="./imu-data_source-material/OEPS-7745_axes.jpg" alt="neuropixels 2.0e headstage (OEPS-7745) axes" width="40%"/>
 
 Typically +Z will align with the direction of tether. With that said, check the documentation
 for your particular headstage to learn its axes mapping.
@@ -67,7 +67,7 @@ Euler angles describe a 3D rotation using three numbers, namely Yaw, Roll, and P
 represents a rotation around an axis. Each of these 1D rotation occurs in a distinct step to
 comprise a 3D rotation. Take the following rotation as an example:
 
-![intrinsic rotation example](./imu-data-source-material/bno055_yaw-roll-pitch-sequence_intrinsic.svg)
+![intrinsic rotation example](./imu-data_source-material/bno055_yaw-roll-pitch-sequence_intrinsic.svg)
 
 When the BNO055 Euler angles are calculated, the order is always as follows: Yaw first, Roll second,
 and Pitch third. Note how the rotational axes changes after each subsequent step in the 3D rotation.
@@ -78,7 +78,7 @@ rotation occurs around z'' instead of z in the fourth plot. This is known as an 
 > The BNO055 always calculates Euler angles as an intrinsic rotation. However, it is worth
 > learning about extrinsic rotations which compute Euler angles based on a fixed coordinate system.
 > Let's take the same Euler angles as before as an example and assume they represent an extrinsic
-> rotation instead: ![extrinsic rotation example](./imu-data-source-material/bno055_yaw-roll-pitch-sequence_extrinsic.svg)
+> rotation instead: ![extrinsic rotation example](./imu-data_source-material/bno055_yaw-roll-pitch-sequence_extrinsic.svg)
 > The end result ends up being different than from the Euler angle calculated as a intrinsic
 > rotation. 
 
@@ -107,7 +107,7 @@ rotation around an axis.
 
 where  $`\hat{x}`$, $`\hat{y}`$, and $`\hat{z}`$ define an axis, and $`θ`$ defines a rotation around that axis as such:
 
-![intrinsic rotation example](./imu-data-source-material/axis-angle.png)[^1]
+![intrinsic rotation example](./imu-data_source-material/axis-angle.png)[^1]
 
 In other words:
 
@@ -245,7 +245,7 @@ plt.show()
 
 The above script produces the following plots:
 
-![quat python demo](./imu-data-source-material/quat-demo.svg)
+![quat python demo](./imu-data_source-material/quat-demo.svg)
 
 The final plot shows $`q_{ab}=q_{b}^{-1}\cdot q_{a}`$ with the reference frame redefined from ENU
 coordinates $`q_{0}`$ to $`q_{a}`$
